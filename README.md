@@ -23,7 +23,6 @@ sistema que construo hoje.
   (em curso)
 - Pós-graduação em Engenharia de Inteligência Artificial Aplicada —
   Anhanguera (em curso)
-- Tecnólogo em Análise e Desenvolvimento de Sistemas — Estácio (2023–2025)
 
 Aberto a estágio e vaga júnior em engenharia de IA.
 
