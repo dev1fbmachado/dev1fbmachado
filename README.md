@@ -21,8 +21,8 @@ sistema que construo hoje.
 
 - Tecnólogo em Inteligência Artificial e Machine Learning — UNIFATECIE
   (em curso)
-- Pós-graduação em Engenharia de Inteligência Artificial Aplicada —
-  Anhanguera (em curso)
+- Pós-graduação em Engenharia de Dados e IA — Anhanguera Educacional -
+  Instituto NTA (em curso)
 
 Aberto a estágio e vaga júnior em engenharia de IA.
 
